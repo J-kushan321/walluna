@@ -1,70 +1,14 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Walluna — Free Mobile &amp; PC Wallpapers in HD &amp; 4K</title><meta name="description" content="Download free HD and 4K wallpapers for mobile phones and PC: anime, JDM cars, dark AMOLED, aesthetic, nature and abstract wallpapers.">
-<meta property="og:title" content="Walluna — Free Mobile &amp; PC Wallpapers in HD &amp; 4K"><meta property="og:description" content="Download free HD and 4K wallpapers for mobile phones and PC: anime, JDM cars, dark AMOLED, aesthetic, nature and abstract wallpapers.">
-<link rel="stylesheet" href="style.css"></head><body><header><div class="nav" style="max-width:1400px">
-<a class="logo" href="index.html"><b>W</b>alluna<small>FREE WALLPAPERS</small></a>
-<div class="search" style="border-radius:999px;max-width:520px"><input id="q" placeholder="Search wallpapers"><button onclick="doSearch()" style="background:#2a2e36;color:#c9d1de;font-size:17px">⌕</button></div>
-<div style="position:relative"><button id="catbtn" style="background:#343945;border:1px solid #3d434f;border-radius:10px;padding:11px 18px;font-weight:700;cursor:pointer">Categories ☰</button>
-<div id="catmenu" style="display:none;position:absolute;right:0;top:52px;background:#2a2e36;border:1px solid #343945;border-radius:14px;padding:10px;width:230px;box-shadow:0 14px 40px rgba(0,0,0,.45);z-index:20">
-<a class="catlink" data-cat="All" style="display:block;padding:10px 13px;border-radius:9px;font-weight:600;color:#c9d1de;cursor:pointer">All</a><a class="catlink" data-cat="Anime" style="display:block;padding:10px 13px;border-radius:9px;font-weight:600;color:#c9d1de;cursor:pointer">Anime</a><a class="catlink" data-cat="JDM Cars" style="display:block;padding:10px 13px;border-radius:9px;font-weight:600;color:#c9d1de;cursor:pointer">JDM Cars</a><a class="catlink" data-cat="Dark & AMOLED" style="display:block;padding:10px 13px;border-radius:9px;font-weight:600;color:#c9d1de;cursor:pointer">Dark & AMOLED</a><a class="catlink" data-cat="Aesthetic" style="display:block;padding:10px 13px;border-radius:9px;font-weight:600;color:#c9d1de;cursor:pointer">Aesthetic</a><a class="catlink" data-cat="Nature" style="display:block;padding:10px 13px;border-radius:9px;font-weight:600;color:#c9d1de;cursor:pointer">Nature</a><a class="catlink" data-cat="Abstract" style="display:block;padding:10px 13px;border-radius:9px;font-weight:600;color:#c9d1de;cursor:pointer">Abstract</a><a class="catlink" data-cat="Mobile" style="display:block;padding:10px 13px;border-radius:9px;font-weight:600;color:#c9d1de;cursor:pointer">Mobile</a><a class="catlink" data-cat="Minimalist" style="display:block;padding:10px 13px;border-radius:9px;font-weight:600;color:#c9d1de;cursor:pointer">Fantasy</a> | <a href="#" data-catlink="Minimalist">Minimalist</a>
-</div></div></div></header>
-<style>
-.navpill{max-width:700px;margin:28px auto 0;background:#2a2e36;border:1px solid #343945;border-radius:14px;display:flex;justify-content:space-between;padding:7px}
-.navpill span{padding:11px 20px;border-radius:10px;font-weight:700;color:#9aa3b2;cursor:pointer;font-size:14px;white-space:nowrap}
-.navpill span.on{background:#2c3a5e;color:#2456e6;box-shadow:inset 3px 0 0 #2456e6}
-.trend{text-align:center;margin:20px 16px 6px;color:#8a93a3;font-size:13px}
-.trend span{margin:0 12px;cursor:pointer}.trend span:hover{color:#2456e6}
-.hwrap{max-width:1352px;margin:auto;padding:26px 26px 60px}
-.tbar{display:flex;align-items:center;gap:12px;margin-bottom:22px}
-.tbar i{width:4px;height:30px;background:#2456e6;border-radius:2px;display:block}
-.tbar h1{font-size:24px;margin:0}
-.wgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 20px}
-.wcard img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;display:block}.wcard[data-dev="Mobile"] img{aspect-ratio:9/16}
-.wcard p{color:#9aa3b2;font-size:13px;margin:10px 2px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-@media(max-width:1000px){.wgrid{grid-template-columns:repeat(3,1fr)}.navpill{overflow-x:auto}}
-@media(max-width:640px){.wgrid{grid-template-columns:repeat(2,1fr)}}
-.tbar{display:flex;align-items:center}.devtoggle{margin-left:auto;display:flex;background:#2a2e36;border:1px solid #3a3f4a;border-radius:999px;padding:4px}.devtoggle button{border:0;background:transparent;color:#c9d1de;font-weight:700;padding:8px 22px;border-radius:999px;cursor:pointer;font-size:14px}.devtoggle button.on{background:#2456e6;color:#fff}@media(max-width:640px){.nav{flex-wrap:wrap;gap:10px}.search{order:3;flex-basis:100%}.trend{overflow-x:auto;white-space:nowrap;padding-bottom:6px}.navpill{overflow-x:auto;justify-content:flex-start}.tbar h1{font-size:20px}.devtoggle button{padding:7px 14px}}.wcard{position:relative}.dlbtn{position:absolute;right:10px;bottom:38px;width:38px;height:38px;border-radius:50%;background:rgba(36,86,230,.92);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px;box-shadow:0 4px 14px rgba(0,0,0,.45);z-index:2}</style>
-<nav class="navpill"><span class="on">⌂ Recent</span><span>🔥 Popular</span><span>★ Featured</span><span>⇄ Random</span><span>▦ Collections</span></nav>
-<div class="trend"><span class="catlink" data-cat="Anime">Anime</span> | <span class="catlink" data-cat="JDM Cars">JDM Cars</span> | <span class="catlink" data-cat="Dark & AMOLED">Dark & AMOLED</span> | <span class="catlink" data-cat="Aesthetic">Aesthetic</span> | <span class="catlink" data-cat="Nature">Nature</span> | <span class="catlink" data-cat="Abstract">Abstract</span> | <span class="catlink" data-cat="Minimalist">Minimalist</span></div>
-<main class="hwrap">
-<div class="tbar"><i></i><h1 id="htitle">Recent Wallpapers</h1><div class="devtoggle"><button id="btnDesk" class="on">Desktop</button><button id="btnMob">Mobile</button></div></div>
-<section class="wgrid" id="grid"><article class="wcard" data-cat="Mobile" data-dev="Mobile" data-search="rapunzel eugene hug mobile wallpaper rapunzel, disney, tangled, mobile mobile">
-<a href="wallpaper/rapunzel-eugene-hug-mobile-wallpaper.html"><img loading="lazy" src="images/rapunzel-eugene-hug-mobile-wallpaper-thumb.jpg" alt="Rapunzel Eugene Hug Mobile Wallpaper"></a>
-<p>Rapunzel Eugene Hug Mobile</p></article>
-<article class="wcard" data-cat="Mobile" data-dev="Mobile" data-search="rapunzel eugene night mobile wallpaper rapunzel, disney, tangled, mobile mobile">
-<a href="wallpaper/rapunzel-eugene-night-mobile-wallpaper.html"><img loading="lazy" src="images/rapunzel-eugene-night-mobile-wallpaper-thumb.jpg" alt="Rapunzel Eugene Night Mobile Wallpaper"></a>
-<p>Rapunzel Eugene Night Mobile</p></article>
-<article class="wcard" data-cat="Mobile" data-dev="Mobile" data-search="rapunzel eugene picnic mobile wallpaper rapunzel, disney, tangled, mobile mobile">
-<a href="wallpaper/rapunzel-eugene-picnic-mobile-wallpaper.html"><img loading="lazy" src="images/rapunzel-eugene-picnic-mobile-wallpaper-thumb.jpg" alt="Rapunzel Eugene Picnic Mobile Wallpaper"></a>
-<p>Rapunzel Eugene Picnic Mobile</p></article>
-<article class="wcard" data-cat="Mobile" data-dev="Mobile" data-search="rapunzel eugene dance mobile wallpaper rapunzel, disney, tangled, mobile mobile">
-<a href="wallpaper/rapunzel-eugene-dance-mobile-wallpaper.html"><img loading="lazy" src="images/rapunzel-eugene-dance-mobile-wallpaper-thumb.jpg" alt="Rapunzel Eugene Dance Mobile Wallpaper"></a>
-<p>Rapunzel Eugene Dance Mobile</p></article>
-<article class="wcard" data-cat="Mobile" data-dev="Mobile" data-search="rapunzel eugene tower mobile wallpaper rapunzel, disney, tangled, mobile mobile">
-<a href="wallpaper/rapunzel-eugene-tower-mobile-wallpaper.html"><img loading="lazy" src="images/rapunzel-eugene-tower-mobile-wallpaper-thumb.jpg" alt="Rapunzel Eugene Tower Mobile Wallpaper"></a>
-<p>Rapunzel Eugene Tower Mobile</p></article>
-<article class="wcard" data-cat="Mobile" data-dev="Mobile" data-search="rapunzel eugene love mobile wallpaper rapunzel, disney, tangled, mobile mobile">
-<a href="wallpaper/rapunzel-eugene-love-mobile-wallpaper.html"><img loading="lazy" src="images/rapunzel-eugene-love-mobile-wallpaper-thumb.jpg" alt="Rapunzel Eugene Love Mobile Wallpaper"></a>
-<p>Rapunzel Eugene Love Mobile</p></article>
-<div class="ad" style="grid-column:1/-1">ADVERTISEMENT</div></section>
-<p id="none" style="display:none;color:#9aa3b2">No wallpapers found. Try another search.</p>
-</main><footer><p><b>Walluna</b> — Free mobile & PC wallpapers in HD and 4K.</p>
-<p><a href="about.html">About</a><a href="privacy.html">Privacy Policy</a><a href="dmca.html">DMCA / Report</a></p>
-<p>Wallpapers are for personal use only.</p></footer><script>
-function doSearch(){var q=document.getElementById('q').value;location.href='index.html?q='+encodeURIComponent(q)}
-document.getElementById('q').addEventListener('keydown',function(e){if(e.key==='Enter')doSearch()});
-var cat='All',dev='PC',q=new URLSearchParams(location.search).get('q')||'';
-if(q)document.getElementById('q').value=q;
-function apply(){var n=0;document.querySelectorAll('.wcard').forEach(function(c){
-var ok=(cat==='All'||c.dataset.cat===cat)&&(dev==='All'||c.dataset.dev===dev)&&(!q||c.dataset.search.includes(q.toLowerCase()));
-c.style.display=ok?'':'none';if(ok)n++});
-document.getElementById('none').style.display=n?'none':'block';
-document.getElementById('htitle').textContent=q?('Results for "'+q+'"'):(cat!=='All'?cat+' Wallpapers':(dev!=='All'?(dev==='PC'?'Desktop':dev)+' Wallpapers':'Recent Wallpapers'))}
-document.querySelectorAll('.catlink').forEach(function(e){e.onclick=function(){cat=e.dataset.cat;dev='All';document.getElementById('catmenu').style.display='none';apply();window.scrollTo(0,0)}});
-function setDev(d){dev=d;cat='All';document.getElementById('btnDesk').className=d==='PC'?'on':'';document.getElementById('btnMob').className=d==='Mobile'?'on':'';apply()}
-document.getElementById('btnDesk').onclick=function(){setDev('PC')};
-document.getElementById('btnMob').onclick=function(){setDev('Mobile')};
-document.querySelectorAll('.devlink').forEach(function(e){e.onclick=function(){dev=e.dataset.dev;cat='All';apply()}});
-document.querySelectorAll('.navpill span').forEach(function(e){e.onclick=function(){document.querySelectorAll('.navpill span').forEach(function(x){x.classList.toggle('on',x===e)});cat='All';dev='PC';q='';document.getElementById('btnDesk').className='on';document.getElementById('btnMob').className='';apply()}});
-document.getElementById('catbtn').onclick=function(){var m=document.getElementById('catmenu');m.style.display=m.style.display==='none'?'block':'none'};
-apply();</script></body></html>
+<title>Walluna — Free 4K Phone Wallpapers</title><meta name="description" content="Download free 4K phone wallpapers: Disney, anime, football, motivational and more. New wallpapers added regularly.">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="nav"><a class="logo" href="index.html">Wall<span>una</span><small>FREE 4K WALLPAPERS</small></a>
+<div class="search"><input id="q" placeholder="Search wallpapers"><button onclick="doSearch()">Search</button></div></div></header>
+<section class="hero"><h1>Free <span>4K Wallpapers</span><br>for your phone</h1>
+<p>Beautiful wallpapers in full quality. Tap a wallpaper and download it free — no sign up.</p></section>
+<div class="chips"><span class="chip on">All</span><span class="chip">Disney</span><span class="chip">Anime</span><span class="chip">Football</span><span class="chip">Motivational</span><span class="chip">Cute</span><span class="chip">Dark</span></div>
+<main class="grid" id="grid"><a class="card" href="wallpaper/rapunzel-eugene-night-mobile-wallpaper.html"><img loading="lazy" src="images/rapunzel-eugene-night-mobile-wallpaper-preview.jpg" alt="Rapunzel & Eugene — Night 4K Wallpaper"><div class="meta"><b>Rapunzel & Eugene — Night</b><span class="badge">4K</span></div></a><a class="card" href="wallpaper/rapunzel-eugene-picnic-mobile-wallpaper.html"><img loading="lazy" src="images/rapunzel-eugene-picnic-mobile-wallpaper-preview.jpg" alt="Rapunzel & Eugene — Picnic 4K Wallpaper"><div class="meta"><b>Rapunzel & Eugene — Picnic</b><span class="badge">4K</span></div></a><a class="card" href="wallpaper/rapunzel-eugene-dance-mobile-wallpaper.html"><img loading="lazy" src="images/rapunzel-eugene-dance-mobile-wallpaper-preview.jpg" alt="Rapunzel & Eugene — Dance 4K Wallpaper"><div class="meta"><b>Rapunzel & Eugene — Dance</b><span class="badge">4K</span></div></a><a class="card" href="wallpaper/rapunzel-eugene-tower-mobile-wallpaper.html"><img loading="lazy" src="images/rapunzel-eugene-tower-mobile-wallpaper-preview.jpg" alt="Rapunzel & Eugene — Tower 4K Wallpaper"><div class="meta"><b>Rapunzel & Eugene — Tower</b><span class="badge">4K</span></div></a><a class="card" href="wallpaper/rapunzel-eugene-love-mobile-wallpaper.html"><img loading="lazy" src="images/rapunzel-eugene-love-mobile-wallpaper-preview.jpg" alt="Rapunzel & Eugene — Love 4K Wallpaper"><div class="meta"><b>Rapunzel & Eugene — Love</b><span class="badge">4K</span></div></a><a class="card" href="wallpaper/rapunzel-eugene-hug-mobile-wallpaper.html"><img loading="lazy" src="images/rapunzel-eugene-hug-mobile-wallpaper-preview.jpg" alt="Rapunzel & Eugene — Hug 4K Wallpaper"><div class="meta"><b>Rapunzel & Eugene — Hug</b><span class="badge">4K</span></div></a></main>
+<footer><a href="about.html">About</a><a href="privacy.html">Privacy</a><a href="dmca.html">DMCA</a><p>© Walluna — Free 4K wallpapers</p></footer>
+<script>
+function doSearch(){var q=document.getElementById('q').value.toLowerCase();document.querySelectorAll('.card').forEach(function(c){c.style.display=c.textContent.toLowerCase().includes(q)?'':'none'})}
+document.getElementById('q').addEventListener('input',doSearch);
+</script></body></html>

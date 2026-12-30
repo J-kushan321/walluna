@@ -6,7 +6,13 @@
 <h1 class="wtitle">Judy — Pink Blanket</h1><p class="wsub">Free 4K phone wallpaper • 1440 × 2560</p>
 <div class="wflex"><div class="wimg"><img src="../images/judy-pink-blanket-mobile-wallpaper-preview.jpg" alt="Judy — Pink Blanket 4K Wallpaper"></div>
 <div class="panel"><button class="dl" onclick="dl(this)">⬇ Download 4K Free</button>
-<div class="info"><b>Resolution:</b> 1440 × 2560<br><b>Format:</b> JPG<br><b>Category:</b> Disney<br><b>Price:</b> Free</div>
+<button id="likeBtn" onclick="toggleLike()" style="margin-top:14px;width:100%;padding:14px;border-radius:14px;border:1px solid #333;background:#17171f;color:#fff;font-size:17px;cursor:pointer">🤍 Like this wallpaper</button>
+<script>
+var likeKey='walluna-like-judy-pink-blanket-mobile-wallpaper';
+function paintLike(){var b=document.getElementById('likeBtn');var on=localStorage.getItem(likeKey)==='1';b.textContent=on?'❤️ Liked':'🤍 Like this wallpaper';b.style.borderColor=on?'#ff4d7e':'#333';b.style.color=on?'#ff7aa2':'#fff'}
+function toggleLike(){var on=localStorage.getItem(likeKey)==='1';localStorage.setItem(likeKey,on?'0':'1');paintLike()}
+paintLike();
+</script><div class="info"><b>Resolution:</b> 1440 × 2560<br><b>Format:</b> JPG<br><b>Category:</b> Disney<br><b>Price:</b> Free</div>
 <p class="tags" style="margin-top:18px"><span>judy</span><span>zootopia</span><span>disney</span><span>cute</span><span>pink</span><span>4k</span><span>phone wallpaper</span></p>
 </div></div></div>
 <section class="rel"><h2>More wallpapers</h2><div class="grid" style="padding:10px 0 0"><a class="card" href="cat-sea-sunset-mobile-wallpaper.html"><img loading="lazy" src="../images/cat-sea-sunset-mobile-wallpaper-preview.jpg" alt="Cat &amp; Sea Sunset — Pastel"><div class="meta"><b>Cat &amp; Sea Sunset — Pastel</b><span class="badge">4K</span></div></a><a class="card" href="stitch-heart-blue-mobile-wallpaper.html"><img loading="lazy" src="../images/stitch-heart-blue-mobile-wallpaper-preview.jpg" alt="Stitch — Heart Blue"><div class="meta"><b>Stitch — Heart Blue</b><span class="badge">4K</span></div></a><a class="card" href="bunnies-sea-mobile-wallpaper.html"><img loading="lazy" src="../images/bunnies-sea-mobile-wallpaper-preview.jpg" alt="Two Bunnies &amp; Sea"><div class="meta"><b>Two Bunnies &amp; Sea</b><span class="badge">4K</span></div></a></div></section>

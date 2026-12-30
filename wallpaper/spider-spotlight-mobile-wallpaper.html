@@ -6,7 +6,13 @@
 <h1 class="wtitle">Spider Spotlight — Dark</h1><p class="wsub">Free 4K phone wallpaper • 1440 × 2560</p>
 <div class="wflex"><div class="wimg"><img src="../images/spider-spotlight-mobile-wallpaper-preview.jpg" alt="Spider Spotlight — Dark 4K Wallpaper"></div>
 <div class="panel"><button class="dl" onclick="dl(this)">⬇ Download 4K Free</button>
-<div class="info"><b>Resolution:</b> 1440 × 2560<br><b>Format:</b> JPG<br><b>Category:</b> Dark<br><b>Price:</b> Free</div>
+<button id="likeBtn" onclick="toggleLike()" style="margin-top:14px;width:100%;padding:14px;border-radius:14px;border:1px solid #333;background:#17171f;color:#fff;font-size:17px;cursor:pointer">🤍 Like this wallpaper</button>
+<script>
+var likeKey='walluna-like-spider-spotlight-mobile-wallpaper';
+function paintLike(){var b=document.getElementById('likeBtn');var on=localStorage.getItem(likeKey)==='1';b.textContent=on?'❤️ Liked':'🤍 Like this wallpaper';b.style.borderColor=on?'#ff4d7e':'#333';b.style.color=on?'#ff7aa2':'#fff'}
+function toggleLike(){var on=localStorage.getItem(likeKey)==='1';localStorage.setItem(likeKey,on?'0':'1');paintLike()}
+paintLike();
+</script><div class="info"><b>Resolution:</b> 1440 × 2560<br><b>Format:</b> JPG<br><b>Category:</b> Dark<br><b>Price:</b> Free</div>
 <p class="tags" style="margin-top:18px"><span>spider</span><span>dark</span><span>spotlight</span><span>black</span><span>amoled</span><span>4k</span><span>phone wallpaper</span></p>
 </div></div></div>
 <section class="rel"><h2>More wallpapers</h2><div class="grid" style="padding:10px 0 0"><a class="card" href="bmw-angel-eyes-mobile-wallpaper.html"><img loading="lazy" src="../images/bmw-angel-eyes-mobile-wallpaper-preview.jpg" alt="BMW Angel Eyes — Dark"><div class="meta"><b>BMW Angel Eyes — Dark</b><span class="badge">4K</span></div></a><a class="card" href="snoopy-moon-mobile-wallpaper.html"><img loading="lazy" src="../images/snoopy-moon-mobile-wallpaper-preview.jpg" alt="Snoopy Moon — Dark"><div class="meta"><b>Snoopy Moon — Dark</b><span class="badge">4K</span></div></a><a class="card" href="spider-man-hanging-black-mobile-wallpaper.html"><img loading="lazy" src="../images/spider-man-hanging-black-mobile-wallpaper-preview.jpg" alt="Spider-Man Hanging — Black"><div class="meta"><b>Spider-Man Hanging — Black</b><span class="badge">4K</span></div></a></div></section>

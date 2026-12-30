@@ -39,3 +39,29 @@ footer a{margin:0 10px;font-weight:700}
 .rel{max-width:1200px;margin:auto;padding:0 20px 60px}
 .rel h2{font-size:26px;font-weight:900}
 @media(max-width:640px){.grid{grid-template-columns:repeat(2,1fr);gap:12px;padding:18px 12px 50px}.hero{padding-top:36px}.search{display:none}}
+
+/* animations */
+@keyframes fadeUp{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+@keyframes gradMove{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+@keyframes floatOrb{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(40px,-50px) scale(1.15)}}
+@keyframes pulseGlow{0%,100%{box-shadow:0 0 0 0 rgba(236,72,153,.45)}50%{box-shadow:0 0 34px 6px rgba(168,85,247,.55)}}
+@keyframes shine{from{transform:translateX(-130%) skewX(-18deg)}to{transform:translateX(230%) skewX(-18deg)}}
+body::before,body::after{content:"";position:fixed;width:520px;height:520px;border-radius:50%;filter:blur(130px);opacity:.28;z-index:-1;pointer-events:none}
+body::before{background:#7c3aed;top:-180px;left:-140px;animation:floatOrb 11s ease-in-out infinite}
+body::after{background:#ec4899;bottom:-220px;right:-140px;animation:floatOrb 13s ease-in-out infinite reverse}
+.hero h1,.hero p,.chips{animation:fadeUp .9s cubic-bezier(.2,.8,.2,1) both}
+.hero p{animation-delay:.15s}.chips{animation-delay:.3s}
+.hero h1 span,.logo span{background-size:220% auto;animation:gradMove 5s ease infinite}
+.card{opacity:0;animation:fadeUp .8s cubic-bezier(.2,.8,.2,1) forwards;position:relative}
+.card:nth-child(1){animation-delay:.05s}.card:nth-child(2){animation-delay:.14s}.card:nth-child(3){animation-delay:.23s}
+.card:nth-child(4){animation-delay:.32s}.card:nth-child(5){animation-delay:.41s}.card:nth-child(6){animation-delay:.5s}
+.card:nth-child(n+7){animation-delay:.55s}
+.card img{transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.card:hover img{transform:scale(1.07)}
+.card:hover{box-shadow:0 18px 44px rgba(168,85,247,.35)}
+.chip{transition:.25s}.chip:hover{transform:translateY(-3px)}
+.dl{animation:pulseGlow 2.4s ease-in-out infinite;position:relative;overflow:hidden}
+.dl::after{content:"";position:absolute;top:0;bottom:0;width:45%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);animation:shine 2.8s ease-in-out infinite}
+.wimg,.panel,.wtitle,.wsub{animation:fadeUp .9s cubic-bezier(.2,.8,.2,1) both}
+.panel{animation-delay:.18s}
+.logo{transition:.3s}.logo:hover{transform:scale(1.04)}

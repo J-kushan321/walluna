@@ -65,3 +65,7 @@ body::after{background:#ec4899;bottom:-220px;right:-140px;animation:floatOrb 13s
 .wimg,.panel,.wtitle,.wsub{animation:fadeUp .9s cubic-bezier(.2,.8,.2,1) both}
 .panel{animation-delay:.18s}
 .logo{transition:.3s}.logo:hover{transform:scale(1.04)}
+
+/* scroll reveal */
+.reveal{opacity:0;transform:translateY(46px) scale(.97);transition:opacity .85s cubic-bezier(.2,.8,.2,1),transform .85s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}

@@ -26,4 +26,6 @@ if(!shown){var d=document.createElement('div');d.id='empty';d.style.cssText='gri
 d.innerHTML='✨ '+cat+' wallpapers coming soon!<br><span style="font-size:15px">New wallpapers are added regularly. Check back soon.</span>';
 document.getElementById('grid').appendChild(d)}
 }});
+</script><script>
+(function(){var g=document.getElementById('grid');if(!g)return;var cards=Array.prototype.slice.call(g.querySelectorAll('.card'));for(var i=cards.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=cards[i];cards[i]=cards[j];cards[j]=t}cards.forEach(function(c){g.appendChild(c)})})();
 </script></body></html>

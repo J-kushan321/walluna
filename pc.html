@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Walluna — Free 4K PC Wallpapers</title><meta name="description" content="Download free 4K PC wallpapers for your desktop monitor: anime, dark, movies and more. New wallpapers added regularly.">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="nav"><a class="logo" href="index.html">Wall<span>una</span><small>FREE 4K WALLPAPERS</small></a>
+<div class="toggle"><a href="index.html">Mobile</a><a class="on" href="pc.html">PC</a></div>
+<div class="search"><input id="q" placeholder="Search PC wallpapers"><button onclick="doSearch()">Search</button></div></div></header>
+<section class="hero"><h1>Free <span>4K PC Wallpapers</span><br>for your monitor</h1>
+<p>Desktop wallpapers in full quality. Tap a wallpaper and download it free — no sign up.</p></section>
+<div class="chips"><span class="chip on">All</span><span class="chip">Anime</span><span class="chip">Dark</span><span class="chip">Movies</span><span class="chip">Cars</span><span class="chip">Disney</span><span class="chip">Abstract</span></div>
+<main class="grid pc" id="grid"><a class="card pc" data-cat="Anime" href="wallpaper/spider-gwen-hood-pc-wallpaper.html"><img loading="lazy" src="images/spider-gwen-hood-pc-wallpaper-thumb.jpg" alt="Spider-Gwen Hood — Anime 4K PC Wallpaper"><div class="meta"><b>Spider-Gwen Hood — Anime</b><span class="badge">4K</span></div></a><a class="card pc" data-cat="Movies" href="wallpaper/gwen-pink-pc-wallpaper.html"><img loading="lazy" src="images/gwen-pink-pc-wallpaper-thumb.jpg" alt="Gwen Pink — Movies 4K PC Wallpaper"><div class="meta"><b>Gwen Pink — Movies</b><span class="badge">4K</span></div></a><a class="card pc" data-cat="Dark" href="wallpaper/dark-queen-pc-wallpaper.html"><img loading="lazy" src="images/dark-queen-pc-wallpaper-thumb.jpg" alt="Dark Queen — Dark 4K PC Wallpaper"><div class="meta"><b>Dark Queen — Dark</b><span class="badge">4K</span></div></a></main>
+<footer><a href="about.html">About</a><a href="privacy.html">Privacy</a><a href="dmca.html">DMCA</a><p>© Walluna — Free 4K wallpapers</p></footer>
+<script>
+function doSearch(){var q=document.getElementById('q').value.toLowerCase();document.querySelectorAll('.card').forEach(function(c){c.style.display=c.textContent.toLowerCase().includes(q)?'':'none'})}
+document.getElementById('q').addEventListener('input',doSearch);
+</script><script>
+var io=new IntersectionObserver(function(es){es.forEach(function(e,i){if(e.isIntersecting){setTimeout(function(){e.target.classList.add('in')},(i%4)*110);io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.card,.panel,.wimg,footer').forEach(function(el){el.classList.add('reveal');io.observe(el)});
+</script><script>
+document.querySelectorAll('.chip').forEach(function(ch){ch.onclick=function(){
+document.querySelectorAll('.chip').forEach(function(c){c.classList.remove('on')});ch.classList.add('on');
+var cat=ch.textContent.trim();var shown=0;
+document.querySelectorAll('.card').forEach(function(card){
+var ok=(cat==='All'||card.dataset.cat===cat);
+card.style.display=ok?'':'none';if(ok){shown++;card.classList.remove('in');requestAnimationFrame(function(){card.classList.add('in')})}});
+var em=document.getElementById('empty');if(em)em.remove();
+if(!shown){var d=document.createElement('div');d.id='empty';d.style.cssText='grid-column:1/-1;text-align:center;color:#a1a1b5;padding:60px 20px;font-size:18px';
+d.innerHTML='✨ '+cat+' PC wallpapers coming soon!<br><span style="font-size:15px">New wallpapers are added regularly. Check back soon.</span>';
+document.getElementById('grid').appendChild(d)}
+}});
+</script><button id="toTop" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})" style="position:fixed;right:18px;bottom:18px;width:48px;height:48px;border:none;border-radius:50%;background:linear-gradient(135deg,#a855f7,#ec4899);color:#fff;font-size:22px;cursor:pointer;box-shadow:0 4px 18px rgba(236,72,153,.45);opacity:0;pointer-events:none;transition:opacity .3s;z-index:999">&#8593;</button><script>addEventListener('scroll',()=>{var b=document.getElementById('toTop');var s=scrollY>600;b.style.opacity=s?'1':'0';b.style.pointerEvents=s?'auto':'none'})</script></body></html>

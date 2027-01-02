@@ -77,7 +77,6 @@ body::after{background:#ec4899;bottom:-220px;right:-140px;animation:floatOrb 13s
 .grid.pc{grid-template-columns:repeat(auto-fill,minmax(330px,1fr))}
 .card.pc img{aspect-ratio:16/9}
 @media(max-width:640px){.grid.pc{grid-template-columns:1fr}.toggle a{padding:7px 16px}}
-.chip.live-chip{background:linear-gradient(90deg,#ff2d55,#ff7a18);border-color:transparent;color:#fff;box-shadow:0 0 18px rgba(255,45,85,.65);animation:livePulse 1.6s ease-in-out infinite}
-.chip.live-chip::before{content:'● ';color:#fff;animation:liveBlink 1s steps(2,start) infinite}
-@keyframes livePulse{0%,100%{box-shadow:0 0 10px rgba(255,45,85,.45)}50%{box-shadow:0 0 26px rgba(255,122,24,.9)}}
-@keyframes liveBlink{50%{opacity:.15}}
+.chip.live-chip{background:linear-gradient(90deg,#a855f7,#ec4899);border-color:transparent;color:#fff;box-shadow:0 6px 22px rgba(236,72,153,.45)}
+.chip.live-chip::before{content:'● ';font-size:10px;vertical-align:2px;animation:liveBlink 1.2s ease-in-out infinite}
+@keyframes liveBlink{0%,100%{opacity:1}50%{opacity:.25}}

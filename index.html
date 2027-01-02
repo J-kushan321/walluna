@@ -21,7 +21,7 @@ document.querySelectorAll('.chip').forEach(function(ch){ch.onclick=function(){
 document.querySelectorAll('.chip').forEach(function(c){c.classList.remove('on')});ch.classList.add('on');
 var cat=ch.textContent.trim();var shown=0;
 document.querySelectorAll('.card').forEach(function(card){
-var ok=(cat==='All'||card.dataset.cat===cat);
+var ok=(cat==='All'?card.dataset.cat!=='Live Wallpaper':card.dataset.cat===cat);
 card.style.display=ok?'':'none';if(ok){shown++;card.classList.remove('in');requestAnimationFrame(function(){card.classList.add('in')})}});
 var em=document.getElementById('empty');if(em)em.remove();
 if(!shown){var d=document.createElement('div');d.id='empty';d.style.cssText='grid-column:1/-1;text-align:center;color:#a1a1b5;padding:60px 20px;font-size:18px';
@@ -30,4 +30,5 @@ document.getElementById('grid').appendChild(d)}
 }});
 </script><script>
 (function(){var g=document.getElementById('grid');if(!g)return;var cards=Array.prototype.slice.call(g.querySelectorAll('.card'));for(var i=cards.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=cards[i];cards[i]=cards[j];cards[j]=t}cards.forEach(function(c){g.appendChild(c)})})();
+document.querySelectorAll('.card').forEach(function(c){if(c.dataset.cat==='Live Wallpaper')c.style.display='none'});
 </script><button id="toTop" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})" style="position:fixed;right:18px;bottom:18px;width:48px;height:48px;border:none;border-radius:50%;background:linear-gradient(135deg,#a855f7,#ec4899);color:#fff;font-size:22px;cursor:pointer;box-shadow:0 4px 18px rgba(236,72,153,.45);opacity:0;pointer-events:none;transition:opacity .3s;z-index:999">&#8593;</button><script>addEventListener('scroll',()=>{var b=document.getElementById('toTop');var s=scrollY>600;b.style.opacity=s?'1':'0';b.style.pointerEvents=s?'auto':'none'})</script></body></html>
